@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML only Website</title>
+    <link rel="stylesheet" href="style.css"/> 
+  </head>
+  <body>
+    <!--Header Section-->
+    <header>
+      <h1>Welcome to My HTML-Only Website</h1>
+      <p>
+        This website is made using using only HTML to demonstrate its core
+        feature
+      </p>
+    </header>
+
+    <!--Navigation Bar-->
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!--Main Content-->
+    <main>
+      <!--About Section-->
+      <section>
+        <h2>About us</h2>
+        <p>This section gives an overview of the website and its purpose</p>
+        <p>HTML is a markup language used for creating websites</p>
+      </section>
+
+      <!--Services Section-->
+      <section id="services">
+        <h2>Our Services</h2>
+        <ol>
+          <li>Web Design</li>
+          <li>Content Creation</li>
+          <li>SEO Optimization</li>
+        </ol>
+      </section>
+
+      <!--Table section-->
+      <section>
+        <h2>Price Table</h2>
+        <table border="2">
+          <caption>
+            Our Pricing Plans
+          </caption>
+          <thead>
+            <tr>
+              <th>Services</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <ul>
+                  <li>Web Design</li>
+                  <li>Software Design</li>
+                </ul>
+              </td>
+              <td>$500</td>
+            </tr>
+            <tr>
+              <td>Content Creation</td>
+              <td>$300</td>
+            </tr>
+            <tr>
+              <td>SEO Optimization</td>
+              <td>$400</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!--Gallery section-->
+      <section id="gallery">
+        <h2>Gallery</h2>
+        <p>Check out some of our recent works</p>
+        <!--Images-->
+        <img
+          src="https://api.reliasoftware.com/uploads/web_development_is_important_176fa0618e.jpg"
+          alt="Sample Image"
+          width="300"
+        />
+        <img src="https://www.hubspot.com/hs-fs/hubfs/content%20creation.png?width=595&height=400&name=content%20creation.png" alt="Sample image 2" width="300" height="175"/>
+      </section>
+
+      <!--Form Section-->
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <!--Contact form-->
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" placeholder="Your Name" required />
+          <br/></br>
+          <label for="email">Email:</label>
+          <input type="email" name="email" placeholder="Your Email" required/>
+            <br><br>
+          <label for="passowrd">Password:</label>
+          <input type="password" name="password">
+          <label for="message">Message:</label>
+          <textarea id="message" rows="4" placeholder="Your Message" required>
+          </textarea>
+          <br><br>
+          <input type="submit" value="Submit"/>
+        </form>
+      </section>
+      <!--Footer-->
+      <footer>
+        <p> &copy; 2024 Suman. All rights reserved</p>
+        <p>Follow us on 
+          <a href="https://www.facebook.com">Facebook</a>
+          <a href="https://www.linkedin.com">Linkedin</a>
+        </p>
+      </footer>
+
+    </main>
+  </body>
+</html>
